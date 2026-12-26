@@ -1,0 +1,107 @@
+{
+  "id": "eow-xbox-ui",
+  "name": "Echoes of Wisdom — Xbox Button UI (v1.1.0)",
+  "name_zh": "塞尔达传说：智慧的再现 1.1.0 Xbox 按键 UI 模组",
+  "version": "1.0.0",
+  "release_date": "2026-12-26",
+  "status": "stable",
+  "summary": "Swaps the in-game displayed A<->B and X<->Y button icons (Xbox layout) for The Legend of Zelda: Echoes of Wisdom v1.1.0. Input mappings are not changed.",
+  "summary_zh": "仅互换游戏内显示的 A/B、X/Y 按键图标（Xbox 布局），不改变模拟器按键映射。",
+  "game": {
+    "title": "The Legend of Zelda: Echoes of Wisdom",
+    "title_zh": "塞尔达传说：智慧的再现",
+    "title_id": "01008CF01BAAC000",
+    "build_id": "9F221E1AFA65BA54",
+    "version_tested": "1.1.0",
+    "versions_supported": ["1.1.0"]
+  },
+  "emulator": {
+    "name": "Ryujinx",
+    "version_tested": "1.4.0",
+    "platform_tested": "Windows",
+    "others_tested": [],
+    "note": "Not tested on other emulators or real Switch hardware."
+  },
+  "mod_folder_name": "XBOX UI Standard",
+  "install": {
+    "windows": "%APPDATA%/Ryujinx/mods/contents/01008cf01baac000/",
+    "linux": "~/.config/Ryujinx/mods/contents/01008cf01baac000/",
+    "macos": "~/Library/Application Support/Ryujinx/mods/contents/01008cf01baac000/",
+    "steps": [
+      "Close Ryujinx.",
+      "Copy the folder 'XBOX UI Standard' into the mods contents directory for Title ID 01008cf01baac000.",
+      "Verify the path: <mods>/01008cf01baac000/XBOX UI Standard/romfs/region_common/ui/GameMain.arc",
+      "Start the game. To disable, delete or rename the folder."
+    ]
+  },
+  "changes": [
+    {
+      "file": "XBOX UI Standard/romfs/region_common/ui/GameMain.arc",
+      "operation": "Swap texture data of ButtonA_00^w <-> ButtonB_00^w and ButtonX_00^w <-> ButtonY_00^w in timg/__Combined.bntx (48x48 ASTC 4x4 sRGB, 3072 bytes each).",
+      "preserved": "v1.1.0 file structure, all 403 texture names/offsets, all bflyt/bflan, all other 399 textures."
+    },
+    {
+      "file": "XBOX UI Standard/romfs/region_common/ui/Keep.arc",
+      "operation": "Same four button textures swapped in timg/__Combined.bntx (HUD prompts).",
+      "preserved": "v1.1.0 file structure, all 138 subfiles except the four swapped texture payloads."
+    },
+    {
+      "file": "XBOX UI Standard/romfs/region_common/ui/Pictogram.bffnt",
+      "operation": "Swap the A<->B and X<->Y glyphs (54x54 px) in the embedded BC7 atlas, sheet 2, then re-encode as BC7 sRGB.",
+      "preserved": "Original BC7 sRGB format (0x2006), flags 0x09, gold icon colors, all other glyphs unchanged."
+    }
+  ],
+  "not_changed": [
+    "Controller/input mapping (map buttons yourself in Ryujinx)",
+    "Nintendo confirm/back behavior (B confirm, A back)",
+    "Controller picture in the System menu (L_SystemMenuController.bflyt stays Switch layout)",
+    "Game logic, saves, cheats"
+  ],
+  "files": [
+    {
+      "path": "XBOX UI Standard/romfs/region_common/ui/GameMain.arc",
+      "size": 38533521,
+      "sha256": "f48fe8020dce6085d327ae970ceddbf688efab304469aff397c7593c55ea611d"
+    },
+    {
+      "path": "XBOX UI Standard/romfs/region_common/ui/Keep.arc",
+      "size": 2794220,
+      "sha256": "fc29a4d7ca16c1240f6d19ecc735cdcab2e37467d8854a59172219641c474d33"
+    },
+    {
+      "path": "XBOX UI Standard/romfs/region_common/ui/Pictogram.bffnt",
+      "size": 4203936,
+      "sha256": "329f7a3d9ccc96d354d3404a1e78b2d6f4d31263b68084eeb03af84fa712e32c"
+    }
+  ],
+  "provenance": {
+    "author": "Carlius",
+    "github": "https://github.com/<GITHUB_USERNAME>",
+    "ai_assisted_by": "DeepSeek-V4.1-Flash-1214",
+    "ai_scope": [
+      "Extracted original v1.1.0 files from the author's own game dump",
+      "Swapped button textures and glyphs",
+      "Wrote documentation and packaged the repository"
+    ],
+    "base": "Original v1.1.0 game files (no files from any 1.0.x mod are included)",
+    "base_files_sha256": {
+      "GameMain.arc": "ddaa03eba3eb114ccdb64279d4e91758531081fd65d275ef86a85d92e41169cf",
+      "Keep.arc": "b3c79e7c570584f891a95ab59fbbfe1cde38a3e310acd89e8c101e627712b781",
+      "Pictogram.bffnt": "718f33b8071fce57582f3a64b90137648c02b64d1e13c9b91500318daca6d05a"
+    },
+    "adapted_from": {
+      "name": "XBOX UI Standard (1.0.x, for Echoes of Wisdom)",
+      "author": null,
+      "url": null,
+      "relation": "Concept and folder naming only; rebuilt independently from v1.1.0 originals because the 1.0.x files crash on v1.1.0."
+    }
+  },
+  "license": {
+    "mod_files": "Personal, non-commercial use only. Contains modified assets derived from The Legend of Zelda: Echoes of Wisdom (c) Nintendo / Grezzo. No game code, keys, or ROM are included.",
+    "documentation_and_metadata": "CC0-1.0",
+    "spdx": "NOASSERTION"
+  },
+  "links": {
+    "repository": "https://github.com/<GITHUB_USERNAME>/eow-xbox-ui"
+  }
+}

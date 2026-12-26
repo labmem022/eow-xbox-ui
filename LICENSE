@@ -1,0 +1,23 @@
+LICENSE
+
+This repository contains two kinds of material with different terms.
+
+1. MOD FILES — everything under "XBOX UI Standard/romfs/"
+
+   These files are modified versions of assets from
+   "The Legend of Zelda: Echoes of Wisdom" (c) Nintendo / Grezzo.
+   They are provided for personal, non-commercial use only.
+   No game code, encryption keys, or ROM files are included.
+   All rights to the original assets remain with their owners.
+
+   You may download and use the mod for personal, non-commercial purposes.
+   Do not sell it or include it in paid products.
+
+2. DOCUMENTATION AND METADATA — README.md, README.zh-CN.md, mod.json,
+   CHANGELOG.md, docs/, screenshots/README.md
+
+   Released under CC0 1.0 Universal (public domain dedication).
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+If you are a rights holder and want this repository removed, please open an
+issue and it will be taken down.
