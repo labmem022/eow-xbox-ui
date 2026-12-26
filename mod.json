@@ -76,7 +76,7 @@
   ],
   "provenance": {
     "author": "Carlius",
-    "github": "https://github.com/<GITHUB_USERNAME>",
+    "github": "https://github.com/labmem022",
     "ai_assisted_by": "DeepSeek-V4.1-Flash-1214",
     "ai_scope": [
       "Extracted original v1.1.0 files from the author's own game dump",
@@ -102,6 +102,6 @@
     "spdx": "NOASSERTION"
   },
   "links": {
-    "repository": "https://github.com/<GITHUB_USERNAME>/eow-xbox-ui"
+    "repository": "https://github.com/labmem022/eow-xbox-ui"
   }
 }
