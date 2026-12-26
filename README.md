@@ -81,10 +81,15 @@ Swaps the **in-game displayed** A↔B and X↔Y button icons (Xbox layout) for *
 
 ## Screenshots
 
-| File | Shows |
+| Echoes menu — `Y 添加` / `B 设置` / `A 返回` | System → Basic Controls — `B 互动` / `A 跳跃` / `Y 同步` / `X 再现` |
 |---|---|
-| `screenshots/01-echo-menu.png` | Echoes menu with swapped button icons |
-| `screenshots/02-system-controls.png` | System → Controls page with swapped icons |
+| <img src="https://github.com/user-attachments/assets/879c7879-6b22-4e2a-8f19-f946b338ae4f" width="800" alt="Echoes menu with swapped button icons"> | <img src="https://github.com/user-attachments/assets/58834a96-cd23-4a19-a714-3b06446e9f7a" width="800" alt="System Basic Controls page with swapped button icons"> |
+
+| In-game quick-select bar — `+ 从图鉴中选择` / `ZR 只显示` / `Y 添加` / `X 排序` | Quick-select bar, show all — `ZL 显示全部` / `Y 添加` / `X 排序` |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/10e05161-10c8-4c0d-9785-1d59f33b8275" width="800" alt="In-game quick-select bar with swapped button icons"> | <img src="https://github.com/user-attachments/assets/c76247b1-3047-46be-9630-de6c2df88bd1" width="800" alt="Quick-select bar show-all mode with swapped button icons"> |
+
+Captured in-game on Ryujinx 1.4.0, game v1.1.0 (Simplified Chinese). Image files are hosted as GitHub issue attachments; see [`screenshots/README.md`](screenshots/README.md) for the same gallery with descriptions.
 
 ## Compatibility / known issues
 

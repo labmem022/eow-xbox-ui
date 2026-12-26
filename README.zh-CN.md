@@ -81,10 +81,15 @@ machine_readable_metadata: mod.json
 
 ## 截图
 
-| 文件 | 内容 |
+| 复制品菜单 — `Y 添加` / `B 设置` / `A 返回` | 系统 → 基本操作 — `B 互动` / `A 跳跃` / `Y 同步` / `X 再现` |
 |---|---|
-| `screenshots/01-echo-menu.png` | 复制品菜单（按键图标已互换） |
-| `screenshots/02-system-controls.png` | 系统 → 基本操作页面（按键图标已互换） |
+| <img src="https://github.com/user-attachments/assets/879c7879-6b22-4e2a-8f19-f946b338ae4f" width="800" alt="复制品菜单（按键图标已互换）"> | <img src="https://github.com/user-attachments/assets/58834a96-cd23-4a19-a714-3b06446e9f7a" width="800" alt="系统 基本操作页面（按键图标已互换）"> |
+
+| 游戏内快捷选择栏 — `+ 从图鉴中选择` / `ZR 只显示` / `Y 添加` / `X 排序` | 快捷选择栏（显示全部）— `ZL 显示全部` / `Y 添加` / `X 排序` |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/10e05161-10c8-4c0d-9785-1d59f33b8275" width="800" alt="游戏内快捷选择栏（按键图标已互换）"> | <img src="https://github.com/user-attachments/assets/c76247b1-3047-46be-9630-de6c2df88bd1" width="800" alt="快捷选择栏 显示全部（按键图标已互换）"> |
+
+实机截图：Ryujinx 1.4.0、游戏 v1.1.0（简体中文）。图片托管在 GitHub 附件；同款图库与说明见 [`screenshots/README.md`](screenshots/README.md)。
 
 ## 兼容性 / 已知问题
 
